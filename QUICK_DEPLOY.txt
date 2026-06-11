@@ -1,0 +1,39 @@
+🚀 TEZKOR DEPLOY - 5 DAQIQADA GITHUB GA!
+=========================================
+
+📋 QISQACHA YO'RIQNOMA:
+
+1️⃣ GIT O'RNATISH:
+   - https://git-scm.com/download/win dan yuklab oling
+   - O'rnating va kompyuterni qayta ishga tushiring
+
+2️⃣ TERMINAL OCHISH:
+   - Windows + R bosing
+   - "cmd" yoki "powershell" yozing
+   - Enter bosing
+
+3️⃣ LOYIHA PAPKASIGA O'TISH:
+   cd "C:\Users\777\Desktop\kiro 5\inclusive-edu"
+
+4️⃣ GIT SOZLASH:
+   git config --global user.name "asadovamalika407-hash"
+   git config --global user.email "your-email@example.com"
+
+5️⃣ GIT REPOSITORY YARATISH:
+   git init
+   git add .
+   git commit -m "Initial commit: Inclusive Education Platform"
+
+6️⃣ GITHUB GA ULASH:
+   git remote add origin https://github.com/asadovamalika407-hash/incluziv-.git
+   git branch -M main
+   git push -u origin main
+
+🔑 AGAR PAROL SO'RALSA:
+   - GitHub → Settings → Developer settings → Personal access tokens
+   - Token yarating va nusxalang
+   - Parol o'rniga token kiriting
+
+✅ TAYYOR! Repository: https://github.com/asadovamalika407-hash/incluziv-
+
+📖 To'liq yo'riqnoma: GITHUB_DEPLOY.md faylini o'qing!

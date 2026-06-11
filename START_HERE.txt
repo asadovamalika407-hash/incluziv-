@@ -1,0 +1,147 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║   🎓 INCLUSIVE EDU - PROFESSIONAL TA'LIM PLATFORMASI         ║
+║                                                               ║
+║   GitHub Repository: asadovamalika407-hash/incluziv-         ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+📚 BOSHLASH UCHUN QAYSI FAYLNI O'QISH KERAK?
+═════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────┐
+│  1️⃣  LOYIHA HAQIDA                                          │
+│      👉 README.md                                            │
+│      Loyihaning to'liq tavsifi, texnologiyalar, xususiyatlar│
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│  2️⃣  GITHUB GA DEPLOY QILISH (ASOSIY!)                      │
+│      👉 DEPLOY_INSTRUKSIYA.txt                               │
+│      Tez va tushunarli yo'riqnoma                            │
+│                                                              │
+│      👉 QUICK_DEPLOY.txt                                     │
+│      5 daqiqada deploy                                       │
+│                                                              │
+│      👉 GITHUB_DEPLOY.md                                     │
+│      To'liq batafsil yo'riqnoma                              │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│  3️⃣  LOYIHANI ISHGA TUSHIRISH                                │
+│      👉 BOSHLASH.md                                          │
+│      Backend va Frontend ni ishga tushirish                  │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│  4️⃣  LOYIHA STRUKTURASI                                      │
+│      👉 PROJECT_STRUCTURE.md                                 │
+│      Fayl va papkalar tuzilmasi                              │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│  5️⃣  DATABASE                                                │
+│      👉 DATABASE_SCHEMA.sql                                  │
+│      PostgreSQL database sxemasi                             │
+└─────────────────────────────────────────────────────────────┘
+
+
+🎯 ENG MUHIM QADAMLAR (TAVSIYA ETILGAN TARTIB)
+═══════════════════════════════════════════════
+
+1. README.md ni o'qing ✅
+2. Git o'rnating (agar yo'q bo'lsa) ✅
+3. DEPLOY_INSTRUKSIYA.txt yordamida GitHub ga yuklang ✅
+4. BOSHLASH.md ga amal qiling va loyihani ishga tushiring ✅
+
+
+📦 LOYIHA TARKIBI
+═════════════════
+
+✅ Backend (NestJS)
+   └─ backend/
+      ├─ src/auth/          - Autentifikatsiya
+      ├─ src/users/         - Foydalanuvchilar
+      ├─ package.json       - Dependencies
+      └─ .env.example       - Environment sozlamalar
+
+✅ Frontend (Next.js)
+   └─ frontend/
+      ├─ src/app/           - Pages
+      ├─ src/components/    - UI komponentlar
+      ├─ package.json       - Dependencies
+      └─ .env.local.example - Environment sozlamalar
+
+✅ Documentation
+   ├─ README.md              - Asosiy hujjat
+   ├─ DEPLOY_INSTRUKSIYA.txt - Deploy yo'riqnomasi
+   ├─ BOSHLASH.md            - Ishga tushirish
+   ├─ PROJECT_STRUCTURE.md   - Struktura
+   ├─ DATABASE_SCHEMA.sql    - Database
+   └─ LICENSE                - MIT License
+
+
+🚀 TEZKOR DEPLOY (QISQACHA)
+═══════════════════════════
+
+Agar sizda Git o'rnatilgan bo'lsa:
+
+1. Terminal/CMD oching
+2. cd "C:\Users\777\Desktop\kiro 5\inclusive-edu"
+3. git init
+4. git add .
+5. git commit -m "Initial commit"
+6. git remote add origin https://github.com/asadovamalika407-hash/incluziv-.git
+7. git push -u origin main
+
+
+💡 YORDAM KERAKMI?
+══════════════════
+
+- Git nima?: https://git-scm.com
+- GitHub nima?: https://github.com
+- NestJS: https://nestjs.com
+- Next.js: https://nextjs.org
+
+- Telegram: @inclusiveedu
+- Email: info@inclusive-edu.uz
+
+
+⚠️ MUHIM ESLATMALAR
+═══════════════════
+
+🔒 .env fayllarini GitHub ga YUKLMANG!
+   - .env.example dan foydalaning
+   - .gitignore fayli buni avtomatik bloklaydi
+
+📦 node_modules GitHub ga yuklanmaydi
+   - .gitignore da mavjud
+   - npm install orqali o'rnatiladi
+
+🔐 Sensitive ma'lumotlar:
+   - Database parollar
+   - JWT secret keys
+   - API keys
+   → Bularni .env da saqlang, GitHub ga yuklmang!
+
+
+✨ KEYINGI QADAMLAR
+═══════════════════
+
+1. ✅ GitHub ga deploy qilish
+2. Vercel ga deploy (Frontend)
+3. Render.com ga deploy (Backend)
+4. PostgreSQL database yaratish
+5. Environment variables sozlash
+6. Loyihani test qilish
+7. README ni yangilash (screenshots qo'shish)
+
+
+═══════════════════════════════════════════════════════════
+
+🎉 OMAD TILAYMIZ!
+
+Repository: https://github.com/asadovamalika407-hash/incluziv-
+
+═══════════════════════════════════════════════════════════

@@ -1,0 +1,243 @@
+═══════════════════════════════════════════════════════════
+   🚀 GITHUB GA DEPLOY - UMUMIY YO'RIQNOMA
+═══════════════════════════════════════════════════════════
+
+📍 REPOSITORY: https://github.com/asadovamalika407-hash/incluziv-.git
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BOSQICH 1: GIT O'RNATISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Saytga kiring: https://git-scm.com/download/win
+2. "64-bit Git for Windows Setup" ni yuklab oling
+3. O'rnating (barcha sozlamalar default)
+4. Kompyuterni QAYTA ISHGA TUSHIRING
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BOSQICH 2: TERMINAL OCHISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Klaviaturada Windows + R bosing
+2. "cmd" yozing
+3. Enter bosing
+
+YO'Q POWERSHELL ISHLATMOQCHI BO'LSANGIZ:
+1. Windows + X bosing
+2. "Windows PowerShell" ni tanlang
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BOSQICH 3: GIT SOZLASH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Terminalda quyidagilarni yozing (Enter bosing):
+
+git config --global user.name "asadovamalika407-hash"
+git config --global user.email "sizning-emailingiz@example.com"
+
+ESLATMA: Emailni GitHub hisobingizdagi email bilan almashtiring!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BOSQICH 4: LOYIHA PAPKASIGA O'TISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+cd "C:\Users\777\Desktop\kiro 5\inclusive-edu"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BOSQICH 5: GIT REPOSITORY YARATISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Quyidagi buyruqlarni birma-bir yozing:
+
+git init
+
+git add .
+
+git commit -m "Initial commit: Inclusive Education Platform"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   BOSQICH 6: GITHUB GA ULASH VA PUSH QILISH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+git remote add origin https://github.com/asadovamalika407-hash/incluziv-.git
+
+git branch -M main
+
+git push -u origin main
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ⚠️ AGAR PAROL SO'RALSA (Authentication)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GitHub endi parol qabul qilmaydi! Token kerak!
+
+📌 PERSONAL ACCESS TOKEN (PAT) YARATISH:
+
+1. GitHub ga kiring: https://github.com
+2. O'ng yuqori burchakdagi profilingizga bosing
+3. Settings → Developer settings (pastda)
+4. Personal access tokens → Tokens (classic)
+5. "Generate new token (classic)" tugmasini bosing
+6. Token nomi: "Inclusive Edu Deploy"
+7. Expiration: "No expiration" (yoki 90 days)
+8. Scope'larni belgilang:
+   ✅ repo (barcha repo checkbox'lari)
+   ✅ workflow
+   ✅ write:packages
+   ✅ delete_repo
+9. Pastga suring va "Generate token" bosing
+10. TOKEN NI NUSXALANG! (Keyinroq ko'rinmaydi!)
+11. Push qilayotganda:
+    - Username: asadovamalika407-hash
+    - Password: TOKENNI KIRITING (parol emas!)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   🔄 AGAR "REPOSITORY ALLAQACHON MAVJUD" XATOSI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Repositoryda fayllar bo'lsa:
+
+git pull origin main --allow-unrelated-histories
+
+git push -u origin main
+
+
+YO'Q REPOSITORY NI TO'LIQLIGICHA ALMASHTIRISH:
+
+git push -u origin main --force
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ✅ MUVAFFAQIYATLI DEPLOY!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Repositoryni tekshiring:
+https://github.com/asadovamalika407-hash/incluziv-
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   🔄 KEYINGI O'ZGARISHLAR UCHUN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Kelajakda yangilanish qilmoqchi bo'lsangiz:
+
+cd "C:\Users\777\Desktop\kiro 5\inclusive-edu"
+
+git add .
+
+git commit -m "Yangilanish tavsifi"
+
+git push origin main
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   📦 DEPLOY QILINGAN FAYLLAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ backend/               - NestJS Backend (25+ fayl)
+✅ frontend/              - Next.js Frontend (15+ fayl)
+✅ DATABASE_SCHEMA.sql    - PostgreSQL schema
+✅ README.md              - Asosiy hujjat
+✅ .gitignore            - Git ignore rules
+✅ BOSHLASH.md           - Loyiha yo'riqnomasi
+✅ PROJECT_STRUCTURE.md  - Fayl strukturasi
+✅ GITHUB_DEPLOY.md      - GitHub deploy hujjati
+
+🚫 DEPLOY QILINMAGAN FAYLLAR (.gitignore):
+- node_modules/
+- .env, .env.local
+- dist/, build/, .next/
+- .vscode/, .idea/
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   🌐 KEYINGI QADAMLAR (OPTIONAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣ VERCEL GA DEPLOY (FRONTEND):
+   - https://vercel.com da ro'yxatdan o'ting
+   - GitHub bilan ulang
+   - "incluziv-" repositoryni import qiling
+   - Root directory: frontend
+   - Deploy tugmasini bosing
+
+2️⃣ RENDER.COM GA DEPLOY (BACKEND):
+   - https://render.com da ro'yxatdan o'ting
+   - New → Web Service
+   - GitHub repositoryni ulang
+   - Root directory: backend
+   - Build command: npm install && npm run build
+   - Start command: npm run start:prod
+
+3️⃣ GITHUB PAGES (STATIC DEMO):
+   - Repository → Settings → Pages
+   - Source: main branch
+   - Folder: / (root)
+   - Save
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ❓ KENG TARQALGAN MUAMMOLAR VA YECHIMLAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ MUAMMO: "git: command not found"
+✅ YECHIM: Git o'rnatilmagan. Bosqich 1 ga qayting.
+
+❌ MUAMMO: "Permission denied"
+✅ YECHIM: Personal Access Token yarating va ishlating.
+
+❌ MUAMMO: "remote: Repository not found"
+✅ YECHIM: Repository URL ni tekshiring:
+   git remote -v
+   git remote set-url origin https://github.com/asadovamalika407-hash/incluziv-.git
+
+❌ MUAMMO: "Updates were rejected"
+✅ YECHIM: git pull origin main --rebase, keyin git push
+
+❌ MUAMMO: "fatal: not a git repository"
+✅ YECHIM: To'g'ri papkada ekanligingizni tekshiring
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   📱 GITHUB DESKTOP (GUI) - OSON YO'L
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Agar terminal bilan ishlash qiyin bo'lsa:
+
+1. https://desktop.github.com dan yuklab oling
+2. GitHub hisobingiz bilan kiring
+3. File → Add Local Repository
+4. "C:\Users\777\Desktop\kiro 5\inclusive-edu" ni tanlang
+5. "Publish repository" bosing
+6. Repository name: incluziv-
+7. Publish tugmasini bosing
+
+KEYINGI O'ZGARISHLAR:
+1. O'zgarishlar avtomatik ko'rinadi
+2. Commit message yozing
+3. "Commit to main" bosing
+4. "Push origin" bosing
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   📞 YORDAM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Git Documentation: https://git-scm.com/doc
+GitHub Help: https://docs.github.com
+Video Tutorial: YouTube da "git push to github" qidiring
+
+
+═══════════════════════════════════════════════════════════
+   🎉 OMAD TILAYMIZ!
+═══════════════════════════════════════════════════════════
+
+Loyihangiz: https://github.com/asadovamalika407-hash/incluziv-
+

@@ -1,0 +1,127 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║     🚀 GITHUB + VERCEL - TEZKOR DEPLOY (10 DAQIQA)           ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════
+   QISM 1: GITHUB GA YUKLASH (5 DAQIQA) 📤
+═══════════════════════════════════════════════════════════════
+
+1️⃣  https://github.com/asadovamalika407-hash/incluziv- ga o'ting
+
+2️⃣  "Add file" → "Upload files" bosing
+
+3️⃣  Windows Explorer da ochish:
+    C:\Users\777\Desktop\kiro 5\inclusive-edu
+
+4️⃣  FAYLLARNI 4 QISMDA YUKLANG:
+
+    📦 1-QISM: Asosiy fayllar
+       └─ README.md, LICENSE, .gitignore, .md fayllar
+       └─ Commit: "Add: Documentation"
+
+    📦 2-QISM: .github papkasi
+       └─ .github/ (butunlay)
+       └─ Commit: "Add: GitHub templates"
+
+    📦 3-QISM: Backend
+       └─ backend/src/, backend/package.json, va hokazo
+       └─ ❌ node_modules YUKLMANG!
+       └─ Commit: "Add: Backend"
+
+    📦 4-QISM: Frontend
+       └─ frontend/src/, frontend/package.json, va hokazo
+       └─ ❌ node_modules, .next YUKLMANG!
+       └─ Commit: "Add: Frontend"
+
+5️⃣  ✅ TAYYOR! Repository to'ldi!
+
+
+═══════════════════════════════════════════════════════════════
+   QISM 2: VERCEL GA DEPLOY (5 DAQIQA) 🚀
+═══════════════════════════════════════════════════════════════
+
+1️⃣  https://vercel.com ga o'ting
+
+2️⃣  "Continue with GitHub" bosing
+    └─ Login va Authorize qiling
+
+3️⃣  "Add New..." → "Project" bosing
+
+4️⃣  "incluziv-" repositoryni toping
+    └─ "Import" bosing
+
+5️⃣  SOZLAMALAR:
+    
+    Framework Preset: Next.js ✅ (avtomatik)
+    
+    Root Directory: "frontend" ⚙️ MUHIM!
+    └─ Edit → "frontend" ni tanlang
+    
+    Build Command: npm run build ✅
+    Output Directory: .next ✅
+
+6️⃣  ENVIRONMENT VARIABLES:
+
+    NEXT_PUBLIC_API_URL = http://localhost:3000/api/v1
+    NEXT_PUBLIC_APP_URL = https://incluziv.vercel.app
+    NEXT_PUBLIC_APP_NAME = Inclusive Edu
+    NEXT_PUBLIC_ENABLE_CHAT = true
+
+7️⃣  "Deploy" tugmasini bosing! 🎉
+
+8️⃣  Kuting: 2-3 daqiqa ⏳
+
+9️⃣  ✅ TAYYOR! URL:
+    https://incluziv-xxx.vercel.app
+
+
+═══════════════════════════════════════════════════════════════
+   ✅ MUVAFFAQIYAT TEKSHIRISH
+═══════════════════════════════════════════════════════════════
+
+✅ GitHub: https://github.com/asadovamalika407-hash/incluziv-
+✅ Vercel: https://incluziv-xxx.vercel.app
+✅ Landing page ko'rinadi
+✅ Responsive ishlaydi
+
+
+═══════════════════════════════════════════════════════════════
+   ⚠️ MUHIM ESLATMALAR
+═══════════════════════════════════════════════════════════════
+
+1. Root Directory: "frontend" ni unutmang!
+2. node_modules ni GitHub ga YUKLMANG!
+3. Environment variables to'g'ri kiriting
+4. Deploy 2-3 daqiqa davom etadi
+
+
+═══════════════════════════════════════════════════════════════
+   🔄 KEYINGI YANGILANISHLAR
+═══════════════════════════════════════════════════════════════
+
+GitHub ga push qilsangiz → Vercel avtomatik deploy qiladi!
+
+Frontend o'zgarsa:
+1. GitHub da Edit qiling
+2. Commit qiling
+3. Vercel avtomatik rebuild qiladi (2-3 daqiqa)
+
+
+═══════════════════════════════════════════════════════════════
+   📖 BATAFSIL YO'RIQNOMA
+═══════════════════════════════════════════════════════════════
+
+To'liq yo'riqnoma: VERCEL_DEPLOY.md
+
+
+═══════════════════════════════════════════════════════════════
+   🎉 OMAD!
+═══════════════════════════════════════════════════════════════
+
+GitHub + Vercel = 10 daqiqa
+Saytingiz jonli bo'lsin! 🚀
+
+https://incluziv.vercel.app
